@@ -1,0 +1,166 @@
+*,html{
+  margin: 0;
+  padding: 0;
+}
+body {
+    background-color: rgb(255, 254, 254);
+}
+
+.container-navbar{
+  background-color: #1d1ba5;
+  width: 100%;
+  height: 10vh;
+
+}
+
+.ul-navbar{ 
+  display: flex;
+  height: 100px;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.li-navbar{
+
+   list-style-type: none;
+   padding: 10px;
+   margin: 5px;
+   color: white;
+   font-size: 20px;
+}
+
+.li-navbar:hover{
+  background-color: rgb(172, 172, 3);
+  transition: .4s ease-in-out;
+  transition-delay: .2s;
+  border-radius: 10px;
+}
+.a-navbar{
+  color: white;
+  text-decoration: none;
+}
+
+.h3-footer{
+  color: white;
+}
+
+.container-content {
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.img-content{
+  width: 25%;
+  height: 55%; 
+}
+
+.container-footer {
+  height: 10vh;
+  background-color: rgb(38, 154, 57);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Global Style */
+.contact {
+  padding: 20px;
+  text-align: center;
+  background-color: #f4f7fc; /* Warna latar belakang */
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap; /* Agar konten responsif dan menyesuaikan ukuran layar */
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  width: 180px;
+  text-align: center;
+  box-shadow: 6px 6px 0px -3px rgba(0,0,0,0.44);
+-webkit-box-shadow: 6px 6px 0px -3px rgba(0,0,0,0.44);
+-moz-box-shadow: 6px 6px 0px -3px rgba(0,0,0,0.44);
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.card:hover {
+  transform: translateY(-5px); /* Efek hover untuk kartu */
+}
+
+.icon img {
+  width: 40px; /* Ukuran logo */
+  height: 40px;
+  object-fit: cover;
+  margin-bottom: 10px; /* Jarak antara logo dan teks */
+}
+
+.info h3 {
+  font-size: 1.1rem;
+  margin: 10px 0;
+}
+
+.contact-link {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  text-align: center;
+  margin-top: 10px; /* Jarak antara teks dan tombol link */
+  
+}
+
+/* WhatsApp - Hijau */
+.contact-link.whatsapp {
+  background-color: #25D366;
+}
+.contact-link.whatsapp:hover {
+  background-color: #128C7E;
+}
+
+/* Email - Biru Tua */
+.contact-link.email {
+  background-color: #0083c0;
+}
+.contact-link.email:hover {
+  background-color: #0072a1;
+}
+
+/* Instagram - Merah Muda */
+.contact-link.instagram {
+  background-color: #E1306C;
+}
+.contact-link.instagram:hover {
+  background-color: #9b1d42;
+}
+
+/* Responsif untuk perangkat lebih kecil */
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column; /* Menyusun konten menjadi satu kolom pada layar kecil */
+    align-items: center;
+  }
+  .card {
+    width: 90%; /* Mengatur lebar kartu agar lebih kecil di layar sempit */
+  }
+}
